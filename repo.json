@@ -1,0 +1,29 @@
+{
+  "repo": "Acer-Predator-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Acer Predator",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Predator (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "acer",
+    "predator"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Acer/Predator/PH315-52 PH317-53",
+      "slug": "acer-predator-ph315-52-ph317-53-efi",
+      "title_en": "Acer Predator PH315-52 PH317-53",
+      "folder": "Acer-Predator-PH315-52-PH317-53",
+      "version": "1.0.8"
+    }
+  ]
+}
