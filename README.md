@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Acer Predator PH315-52 PH317-53** — [EFI Download](https://github.com/ocboot/Acer-Predator-Hackintosh-EFI/releases/download/latest/Acer-Predator-PH315-52-PH317-53-EFI.7z) · [Details](https://ocboot.com/acer-predator-ph315-52-ph317-53-efi/)
+- **Acer Predator PH315-52 PH317-53** — [EFI Download](https://github.com/ocboot/Acer-Predator-Hackintosh-EFI/releases/download/latest/Acer-Predator-PH315-52-PH317-53-EFI.7z) · [Details](https://ocboot.com/acer-predator-ph315-52-ph317-53-hackintosh-efi/)
 
 ## Installation Guide
 
