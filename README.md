@@ -1,37 +1,34 @@
-# Acer Predator — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="Acer Predator Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-1-green.svg)](https://ocboot.com)
+<h1 align="center">Acer Predator — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **Acer Predator** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>Acer Predator</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Acer Predator PH315-52 PH317-53** | - | - | macOS | [Download 7z](https://github.com/ocboot/Acer-Predator-Hackintosh-EFI/releases/download/latest/Acer-Predator-PH315-52-PH317-53-EFI.7z) · [Details](https://ocboot.com/acer-predator-ph315-52-ph317-53-efi/) |
+- **Acer Predator PH315-52 PH317-53** — [EFI Download](https://github.com/ocboot/Acer-Predator-Hackintosh-EFI/releases/download/latest/Acer-Predator-PH315-52-PH317-53-EFI.7z) · [Details](https://ocboot.com/acer-predator-ph315-52-ph317-53-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### Acer Predator PH315-52 PH317-53
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Notes: Make sure to change SATA mode to AHCI in BIOS (cannot be RST mode), otherwise the drive will not be detected.
+## Disclaimer
 
-Possibly compatible:
-
-Predator Helios 300 PH315-52
-
-PH317-53
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Acer-Predator-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
